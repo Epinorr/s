@@ -1,0 +1,32 @@
+{
+  "changed_files": [
+    "frontend/autoloader/app.js",
+    "frontend/autoloader/index.html",
+    "frontend/autoloader/style.css",
+    "frontend/installer-page/index.html",
+    "frontend/pointer/index.html",
+    "src/main.c",
+    "tools/gen_file_registry.py",
+    "tools/gen_version.py"
+  ],
+  "runtime_and_payloads_unchanged": true,
+  "latest_relapse_only_orchestrator_and_progress_parser_preserved": true,
+  "source_version_header_preserved": true,
+  "background_matches_previous_base64": true,
+  "appearance_matches_approved_previous_release": true,
+  "syntax_checks": "passed",
+  "source_archive": "ps5-webkit-autoloader-main.zip",
+  "source_archive_sha256": "bb791a0b6b6ed8fe80faacec4e9787fb01f66fc0b411ac4097d9f4adaa821dae",
+  "upstream_version": "0.9.0",
+  "original_archive_preserved": true,
+  "tests": {
+    "autoload_payload": "passed on upstream and customized",
+    "installer": "passed on upstream and customized",
+    "selection_flow": "passed on upstream and customized",
+    "elfldr_check": "same failure on both: missing src/standalone.js",
+    "modular_build": "same failure on both: remote-loader Wobkot submodule is not initialized"
+  },
+  "full_build": "not performed: supplied archive lacks third-party submodules",
+  "visual_browser_check": "not performed; appearance CSS is byte-identical to previous approved customization",
+  "ps5_hardware_check": "not performed"
+}
